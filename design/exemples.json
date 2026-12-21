@@ -1,0 +1,104 @@
+[
+  {
+    "id": "cp-add",
+    "niveau": "CP",
+    "piste": "addition",
+    "enonce": "Tu as 6 livres. Tu en ajoutes 3. Combien en as-tu ?",
+    "reponse": "9",
+    "indice": "Pose 6 jetons, puis ajoute 3 jetons."
+  },
+  {
+    "id": "cp-sub",
+    "niveau": "CP",
+    "piste": "soustraction",
+    "enonce": "Il reste 8 places. Deux voitures arrivent. Combien de places restent libres ?",
+    "reponse": "6",
+    "indice": "Dessine 8 places. Barre les 2 places prises."
+  },
+  {
+    "id": "cp-pro",
+    "niveau": "CP",
+    "piste": "probleme",
+    "enonce": "Il y a 5 livres rouges et 4 bleus. Combien de livres en tout ?",
+    "reponse": "9",
+    "indice": "Réunis les deux groupes.",
+    "operation": "+"
+  },
+  {
+    "id": "cp-fr",
+    "niveau": "CP",
+    "piste": "lecture",
+    "enonce": "Quel mot commence par la même lettre que « lac » ?",
+    "reponse": "livre",
+    "indice": "Regarde la première lettre de lac.",
+    "choix": [
+      "livre",
+      "route",
+      "pont"
+    ]
+  },
+  {
+    "id": "cp-sens",
+    "niveau": "CP",
+    "piste": "comprehension",
+    "enonce": "Lina pose le sac dans la voiture. Où est le sac ?",
+    "reponse": "dans la voiture",
+    "indice": "Écoute la phrase une seconde fois.",
+    "choix": [
+      "dans la voiture",
+      "sur le banc",
+      "sous le pont"
+    ]
+  },
+  {
+    "id": "ce-add",
+    "niveau": "CE1",
+    "piste": "addition",
+    "enonce": "On charge 28 livres puis 15 autres. Combien en tout ?",
+    "reponse": "43",
+    "indice": "Ajoute 10 puis 5."
+  },
+  {
+    "id": "ce-sub",
+    "niveau": "CE1",
+    "piste": "soustraction",
+    "enonce": "Sur 52 colis, tu en livres 18. Combien en reste-t-il ?",
+    "reponse": "34",
+    "indice": "Retire 20 puis remets 2."
+  },
+  {
+    "id": "ce-pro",
+    "niveau": "CE1",
+    "piste": "probleme",
+    "enonce": "Il y a 32 livres. On en dépose 14. Combien en reste-t-il ?",
+    "reponse": "18",
+    "indice": "Le nombre de livres diminue.",
+    "operation": "-"
+  },
+  {
+    "id": "ce-fr",
+    "niveau": "CE1",
+    "piste": "lecture",
+    "enonce": "Complète « Les voitures … sur le pont. »",
+    "reponse": "roulent",
+    "indice": "Il y a plusieurs voitures.",
+    "choix": [
+      "roulent",
+      "roule",
+      "roules"
+    ]
+  },
+  {
+    "id": "ce-sens",
+    "niveau": "CE1",
+    "piste": "comprehension",
+    "enonce": "Après le tunnel, tourne à droite. Quand faut-il tourner ?",
+    "reponse": "après le tunnel",
+    "indice": "Repère le premier mot de la consigne.",
+    "choix": [
+      "avant le tunnel",
+      "après le tunnel",
+      "dans le tunnel"
+    ]
+  }
+]

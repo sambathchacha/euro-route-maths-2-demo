@@ -1,0 +1,373 @@
+{
+  "usage": "Graphe de conception, liaisons bidirectionnelles condensées. Identifiants de jeu. Aucun itinéraire GPS.",
+  "villes": [
+    {
+      "id": "PAR",
+      "ville": "Paris",
+      "pays": "FR",
+      "identite": "Quais clairs et toits de zinc",
+      "approche": "Longer le fleuve, tourner au pont",
+      "mission": "Livrer un carnet au kiosque",
+      "cote": "droite"
+    },
+    {
+      "id": "STR",
+      "ville": "Strasbourg",
+      "pays": "FR",
+      "identite": "Canaux, pans de bois et tram",
+      "approche": "Franchir le canal puis suivre le quai",
+      "mission": "Porter des livres à la médiathèque",
+      "cote": "droite"
+    },
+    {
+      "id": "LYO",
+      "ville": "Lyon",
+      "pays": "FR",
+      "identite": "Deux rives et coteaux serrés",
+      "approche": "Descendre vers une passerelle",
+      "mission": "Retrouver un marché de quartier",
+      "cote": "droite"
+    },
+    {
+      "id": "NIC",
+      "ville": "Nice",
+      "pays": "FR",
+      "identite": "Promenade, mer et façades pastel",
+      "approche": "Quitter le front de mer par une rue plantée",
+      "mission": "Apporter des parasols",
+      "cote": "droite"
+    },
+    {
+      "id": "BOR",
+      "ville": "Bordeaux",
+      "pays": "FR",
+      "identite": "Pierre blonde et larges quais",
+      "approche": "Contourner une place pavée",
+      "mission": "Distribuer des affiches",
+      "cote": "droite"
+    },
+    {
+      "id": "ZRH",
+      "ville": "Zurich",
+      "pays": "CH",
+      "identite": "Lac, tram et collines",
+      "approche": "Sortir du dépôt par les quais ou le parc",
+      "mission": "Charger les livres du voyage",
+      "cote": "droite"
+    },
+    {
+      "id": "INN",
+      "ville": "Innsbruck",
+      "pays": "AT",
+      "identite": "Vallée étroite et façades colorées",
+      "approche": "Passer le pont sous la crête",
+      "mission": "Livrer des skis",
+      "cote": "droite"
+    },
+    {
+      "id": "MIL",
+      "ville": "Milan",
+      "pays": "IT",
+      "identite": "Arcades, tram jaune et canal",
+      "approche": "Choisir le canal ou le boulevard",
+      "mission": "Déposer les livres à la bibliothèque",
+      "cote": "droite"
+    },
+    {
+      "id": "BER",
+      "ville": "Berlin",
+      "pays": "DE",
+      "identite": "Avenues, rails et brique industrielle",
+      "approche": "Passer sous le viaduc",
+      "mission": "Acheminer des vélos",
+      "cote": "droite"
+    },
+    {
+      "id": "MUC",
+      "ville": "Munich",
+      "pays": "DE",
+      "identite": "Toits rouges et jardins",
+      "approche": "Suivre une avenue arborée",
+      "mission": "Transporter des plants",
+      "cote": "droite"
+    },
+    {
+      "id": "PRG",
+      "ville": "Prague",
+      "pays": "CZ",
+      "identite": "Flèche sombre et tuiles serrées",
+      "approche": "Rejoindre une place par une rampe",
+      "mission": "Livrer des instruments",
+      "cote": "droite"
+    },
+    {
+      "id": "VIE",
+      "ville": "Vienne",
+      "pays": "AT",
+      "identite": "Façades claires et grand boulevard",
+      "approche": "Quitter le boulevard au théâtre",
+      "mission": "Déposer des partitions",
+      "cote": "droite"
+    },
+    {
+      "id": "BCN",
+      "ville": "Barcelone",
+      "pays": "ES",
+      "identite": "Îlots à pans coupés et palmiers",
+      "approche": "Tourner au carrefour en biseau",
+      "mission": "Livrer des mosaïques",
+      "cote": "droite"
+    },
+    {
+      "id": "ROM",
+      "ville": "Rome",
+      "pays": "IT",
+      "identite": "Pins parasols et murs ocre",
+      "approche": "Contourner un jardin en terrasse",
+      "mission": "Apporter des carnets de croquis",
+      "cote": "droite"
+    },
+    {
+      "id": "LIS",
+      "ville": "Lisbonne",
+      "pays": "PT",
+      "identite": "Faïences, pentes et estuaire",
+      "approche": "Descendre en lacets vers le quai",
+      "mission": "Livrer des carreaux",
+      "cote": "droite"
+    },
+    {
+      "id": "OSL",
+      "ville": "Oslo",
+      "pays": "NO",
+      "identite": "Fjord, bois sombre et verre",
+      "approche": "Suivre la rive entre collines et port",
+      "mission": "Livrer des pagaies",
+      "cote": "droite"
+    },
+    {
+      "id": "STO",
+      "ville": "Stockholm",
+      "pays": "SE",
+      "identite": "Îlots, ponts et enduits chauds",
+      "approche": "Changer de rive au pont haut",
+      "mission": "Transporter des cartes marines",
+      "cote": "droite"
+    },
+    {
+      "id": "CPH",
+      "ville": "Copenhague",
+      "pays": "DK",
+      "identite": "Canaux et pistes cyclables",
+      "approche": "Rejoindre le port par les docks",
+      "mission": "Déposer des casques",
+      "cote": "droite"
+    },
+    {
+      "id": "LON",
+      "ville": "Londres",
+      "pays": "GB",
+      "identite": "Brique, parc et bus rouges",
+      "approche": "Rouler à gauche le long du parc",
+      "mission": "Rejoindre une librairie",
+      "cote": "gauche"
+    },
+    {
+      "id": "AMS",
+      "ville": "Amsterdam",
+      "pays": "NL",
+      "identite": "Pignons étroits et ponts bas",
+      "approche": "Franchir deux canaux",
+      "mission": "Livrer des fleurs",
+      "cote": "droite"
+    }
+  ],
+  "liaisons": [
+    {
+      "a": "ZRH",
+      "b": "MIL",
+      "ambiance": "alpin",
+      "phase": 1
+    },
+    {
+      "a": "PAR",
+      "b": "STR",
+      "ambiance": "plaine",
+      "phase": 2
+    },
+    {
+      "a": "PAR",
+      "b": "LYO",
+      "ambiance": "collines",
+      "phase": 2
+    },
+    {
+      "a": "PAR",
+      "b": "BOR",
+      "ambiance": "plaine",
+      "phase": 2
+    },
+    {
+      "a": "PAR",
+      "b": "LON",
+      "ambiance": "navette",
+      "phase": 2
+    },
+    {
+      "a": "PAR",
+      "b": "AMS",
+      "ambiance": "plaine",
+      "phase": 2
+    },
+    {
+      "a": "BOR",
+      "b": "LYO",
+      "ambiance": "collines",
+      "phase": 2
+    },
+    {
+      "a": "BOR",
+      "b": "BCN",
+      "ambiance": "pyrenees",
+      "phase": 2
+    },
+    {
+      "a": "BOR",
+      "b": "LIS",
+      "ambiance": "atlantique",
+      "phase": 2
+    },
+    {
+      "a": "LYO",
+      "b": "NIC",
+      "ambiance": "mediterranee",
+      "phase": 2
+    },
+    {
+      "a": "LYO",
+      "b": "ZRH",
+      "ambiance": "lac",
+      "phase": 2
+    },
+    {
+      "a": "LYO",
+      "b": "MIL",
+      "ambiance": "alpin",
+      "phase": 2
+    },
+    {
+      "a": "NIC",
+      "b": "BCN",
+      "ambiance": "mediterranee",
+      "phase": 2
+    },
+    {
+      "a": "NIC",
+      "b": "MIL",
+      "ambiance": "riviera",
+      "phase": 2
+    },
+    {
+      "a": "BCN",
+      "b": "LIS",
+      "ambiance": "iberique",
+      "phase": 2
+    },
+    {
+      "a": "STR",
+      "b": "ZRH",
+      "ambiance": "rhin",
+      "phase": 2
+    },
+    {
+      "a": "STR",
+      "b": "MUC",
+      "ambiance": "foret",
+      "phase": 2
+    },
+    {
+      "a": "STR",
+      "b": "AMS",
+      "ambiance": "rhin",
+      "phase": 2
+    },
+    {
+      "a": "ZRH",
+      "b": "INN",
+      "ambiance": "alpin",
+      "phase": 2
+    },
+    {
+      "a": "MUC",
+      "b": "INN",
+      "ambiance": "alpin",
+      "phase": 2
+    },
+    {
+      "a": "INN",
+      "b": "MIL",
+      "ambiance": "alpin",
+      "phase": 2
+    },
+    {
+      "a": "INN",
+      "b": "VIE",
+      "ambiance": "vallee",
+      "phase": 2
+    },
+    {
+      "a": "MIL",
+      "b": "ROM",
+      "ambiance": "apennins",
+      "phase": 2
+    },
+    {
+      "a": "MUC",
+      "b": "PRG",
+      "ambiance": "foret",
+      "phase": 2
+    },
+    {
+      "a": "PRG",
+      "b": "VIE",
+      "ambiance": "collines",
+      "phase": 2
+    },
+    {
+      "a": "PRG",
+      "b": "BER",
+      "ambiance": "plaine",
+      "phase": 2
+    },
+    {
+      "a": "AMS",
+      "b": "BER",
+      "ambiance": "plaine",
+      "phase": 2
+    },
+    {
+      "a": "BER",
+      "b": "CPH",
+      "ambiance": "baltique",
+      "phase": 2
+    },
+    {
+      "a": "CPH",
+      "b": "OSL",
+      "ambiance": "scandinave",
+      "phase": 2
+    },
+    {
+      "a": "CPH",
+      "b": "STO",
+      "ambiance": "scandinave",
+      "phase": 2
+    },
+    {
+      "a": "OSL",
+      "b": "STO",
+      "ambiance": "foret",
+      "phase": 2
+    }
+  ]
+}
