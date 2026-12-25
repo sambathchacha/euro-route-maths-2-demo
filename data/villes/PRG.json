@@ -1,0 +1,1 @@
+{"id":"PRG","layout":"MIL","fork":["nabrezi","hradni"],"names":["Nábřeží","Hradní ulice"],"streets":["Houslařská","Zvonařská","Mostecká"],"lengths":[240,300,250],"library":2,"ports":{"MUC":"sumava","VIE":"morava","BER":"labe"},"biome":"collines","approach":{"rise":7,"outer":540,"inner":322}}

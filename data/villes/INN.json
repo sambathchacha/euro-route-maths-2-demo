@@ -1,0 +1,1 @@
+{"id":"INN","layout":"MIL","fork":["inn","tour"],"names":["Quai de l’Inn","Rue de la Tour"],"streets":["Place du Petit Toit d’or","Avenue du Nord","Rue des Tilleuls"],"lengths":[255,300,235],"library":1,"ports":{"ZRH":"arlberg","MIL":"brenner","MUC":"vallee","VIE":"unterland"},"biome":"alpin"}

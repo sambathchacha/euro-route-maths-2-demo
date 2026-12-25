@@ -1,75 +1,136 @@
-// One complete cache per scope and version. Do not evict the current
-// application while a replacement is downloading or in use in another tab.
-const version = "d166ebe19a9ea987555d";
-const prefix = "erm2-alps-" + self.registration.scope + "-";
-const name = prefix + version;
+// Ne jamais activer une nouvelle version tant que le jeu précédent est ouvert.
+const version = "e3a76d0a4d397c4f4aa2";
+const scope = self.registration.scope,
+  prefix = "erm2-alps-" + scope + "-",
+  name = prefix + version;
 const hash = async (b) =>
   [...new Uint8Array(await crypto.subtle.digest("SHA-256", b))]
     .map((x) => x.toString(16).padStart(2, "0"))
     .join("");
-self.addEventListener("install", (event) =>
-  event.waitUntil(
-    (async () => {
-      const manifest = await fetch("./pack.json", { cache: "no-store" });
-      if (!manifest.ok) throw Error("Pack inaccessible");
-      const data = await manifest.clone().json();
-      if (
-        data.version !== version ||
-        !(
-          await hash(new TextEncoder().encode(JSON.stringify(data.files)))
-        ).startsWith(version)
-      )
-        throw Error("Version incohérente");
-      const cache = await caches.open(name);
-      // An update to the worker alone must not replace the active pack in place.
-      if (await cache.match("./pack.json")) return;
-      try {
-        for (const file of data.files) {
-          const url = new URL(file.url, self.registration.scope);
-          if (!url.href.startsWith(self.registration.scope))
-            throw Error("Chemin inattendu");
-          const response = await fetch(url, { cache: "no-cache" });
-          const bytes = await response.clone().arrayBuffer();
-          if (
-            !response.ok ||
-            bytes.byteLength !== file.bytes ||
-            (await hash(bytes)) !== file.sha256
-          )
-            throw Error("Ressource invalide " + file.url);
-          await cache.put(url, response);
-        }
-        await cache.put("./pack.json", manifest);
-      } catch (e) {
-        await caches.delete(name);
-        throw e;
+const cacheName = (region) => (region ? name + "/" + region : name);
+const marker = "./pack.json";
+const jobs = new Map();
+async function fill(region, manifest) {
+  const id = cacheName(region);
+  if (jobs.has(id)) return jobs.get(id);
+  async function run() {
+    const files = (await manifest.clone().json()).files.filter(
+      (f) => (f.region || "") === region,
+    );
+    if (!files.length) throw Error("Région inconnue");
+    const cache = await caches.open(id);
+    const complete = await cache.match(marker);
+    if (complete) return;
+    try {
+      for (const f of files) {
+        const url = new URL(f.url, scope);
+        if (!url.href.startsWith(scope)) throw Error("Chemin inattendu");
+        const response = await fetch(url, {
+          cache: "no-cache",
+          redirect: "error",
+        });
+        const bytes = await response.clone().arrayBuffer();
+        if (
+          !response.ok ||
+          bytes.byteLength !== f.bytes ||
+          (await hash(bytes)) !== f.sha256
+        )
+          throw Error("Ressource invalide " + f.url);
+        await cache.put(url, response);
       }
-    })(),
-  ),
-);
-self.addEventListener("activate", (event) =>
-  event.waitUntil(
+      await cache.put(marker, manifest.clone());
+    } catch (e) {
+      await caches.delete(id);
+      throw e;
+    }
+  }
+  const job = run().finally(() => jobs.delete(id));
+  jobs.set(id, job);
+  return job;
+}
+async function install() {
+  const manifest = await fetch(marker, { cache: "no-store" });
+  if (!manifest.ok) throw Error("Inventaire inaccessible");
+  const data = await manifest.clone().json();
+  if (
+    data.version !== version ||
+    !(
+      await hash(new TextEncoder().encode(JSON.stringify(data.files)))
+    ).startsWith(version)
+  )
+    throw Error("Version incohérente");
+  const existing = await caches.keys();
+  try {
+    await fill("", manifest);
+    // Les Alpes servent d'accueil. Transférer aussi les régions précédemment installées.
+    for (const region of new Set(
+      data.files.map((f) => f.region).filter(Boolean),
+    )) {
+      if (
+        region === "alpes" ||
+        existing.some((k) => k.startsWith(prefix) && k.endsWith("/" + region))
+      )
+        await fill(region, manifest);
+    }
+  } catch (error) {
+    for (const k of await caches.keys())
+      if ((k === name || k.startsWith(name + "/")) && !existing.includes(k))
+        await caches.delete(k);
+    throw error;
+  }
+}
+self.addEventListener("install", (e) => e.waitUntil(install()));
+self.addEventListener("activate", (e) =>
+  e.waitUntil(
     (async () => {
-      for (const key of await caches.keys())
-        if (key !== name && key.startsWith(prefix)) await caches.delete(key);
+      for (const k of await caches.keys())
+        if (k.startsWith(prefix) && k !== name && !k.startsWith(name + "/"))
+          await caches.delete(k);
       await self.clients.claim();
     })(),
   ),
 );
-self.addEventListener("fetch", (event) => {
-  if (
-    event.request.method !== "GET" ||
-    !event.request.url.startsWith(self.registration.scope)
-  )
-    return;
-  const url = new URL(event.request.url);
-  if (url.pathname.endsWith("/")) url.pathname += "index.html";
-  event.respondWith(
-    caches
-      .open(name)
-      .then(
-        async (cache) =>
-          (await cache.match(url, { ignoreSearch: true })) ||
-          fetch(event.request),
-      ),
+self.addEventListener("message", (e) => {
+  if (e.data?.type !== "region" || !e.ports[0]) return;
+  const port = e.ports[0];
+  e.waitUntil(
+    (async () => {
+      try {
+        const region = e.data.region;
+        if (!/^[a-z0-9_-]+$/.test(region)) throw Error("Région inconnue");
+        const manifest = await (await caches.open(name)).match(marker);
+        await fill(region, manifest);
+        port.postMessage({ ok: true, version });
+      } catch (e) {
+        port.postMessage({ ok: false, error: e.message });
+      }
+    })(),
   );
+});
+let directory;
+async function serve(request) {
+  const url = new URL(request.url);
+  if (url.pathname.endsWith("/")) url.pathname += "index.html";
+  const core = await caches.open(name);
+  if (!directory) {
+    const manifest = await core.match(marker);
+    if (manifest)
+      directory = new Map(
+        (await manifest.clone().json()).files.map((f) => [
+          new URL(f.url, scope).pathname,
+          f.region,
+        ]),
+      );
+  }
+  const region = directory?.get(url.pathname);
+  const cache = region ? await caches.open(cacheName(region)) : core;
+  if (!region || (await cache.match(marker))) {
+    const res = await cache.match(url, { ignoreSearch: true });
+    if (res) return res;
+  }
+  return fetch(request);
+}
+self.addEventListener("fetch", (e) => {
+  if (e.request.method === "GET" && e.request.url.startsWith(scope))
+    e.respondWith(serve(e.request));
 });

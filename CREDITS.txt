@@ -1,0 +1,25 @@
+EURO-ROUTE MATHS 2 · CRÉDITS ET LICENCES
+
+Jeu, textes, routes, villes, véhicules, sons et dessins : créations originales d'Euro-Route Maths.
+Les véhicules sont inventés. Aucune marque automobile n'est représentée.
+Ce jeu n'est affilié à aucun éditeur, à aucune marque et à aucun jeu de société.
+
+Moteur 3D
+- Three.js 0.180.0, auteurs de three.js, licence MIT. Voir THREE-LICENSE.txt.
+
+Polices
+- Sofia Sans et Sofia Sans Extra Condensed, Lettersoup, licence SIL Open Font 1.1. Voir fonts/OFL.txt.
+
+Textures de la route, des murs et des feuillages : domaine public (CC0 1.0)
+- Poly Haven, https://polyhaven.com : clean_asphalt, asphalt_02, white_stucco, marble_01, white_sandstone_blocks_02, clay_roof_tiles_02, grey_roof_tiles_02, cobblestone_square, leafy_grass, forest_leaves_02, marble_cliff_01, gray_rocks, snow_02, farm_soil, fir_sapling_medium.
+- ambientCG, https://ambientcg.com : Bricks051, WoodSiding001, Concrete034, PavingStones150, CorrugatedSteel005, Grass004, LeafSet001, LeafSet010, LeafSet014, LeafSet016, LeafSet018, LeafSet022, LeafSet024.
+
+Plantes, arbustes et rochers scannés du bord de route : domaine public (CC0 1.0)
+- Poly Haven, https://polyhaven.com : grass_medium_01, grass_medium_02, dandelion_01, wild_rooibos_bush, fern_02, nettle_plant, rock_moss_set_02, searsia_lucida.
+
+Carte d'Europe : image composée pour ce jeu à partir de données libres
+- Côtes, frontières, fleuves et lacs : Natural Earth, domaine public.
+- Relief : tuiles Terrain Tiles de Mapzen (Tilezen). Sources : ETOPO1 (NOAA) ; GMTED2010 et SRTM, courtoisie de l'U.S. Geological Survey ; EU-DEM, produit avec le financement de l'Union européenne, données Copernicus ; Autriche © offene Daten Österreichs, Digitales Geländemodell (DGM) Österreich ; Norvège © Kartverket ; Royaume-Uni © Environment Agency copyright and/or database right 2015, tous droits réservés.
+
+Cartes postales : images calculées par le jeu lui-même.
+Vie privée : aucune publicité, aucun compte, aucun suivi. La partie reste sur l'appareil.
