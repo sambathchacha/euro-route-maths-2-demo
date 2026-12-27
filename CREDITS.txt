@@ -37,5 +37,6 @@ Carte d'Europe : image composée pour ce jeu à partir de données libres
 - Côtes, frontières, fleuves et lacs : Natural Earth, domaine public.
 - Relief : tuiles Terrain Tiles de Mapzen (Tilezen). Sources : ETOPO1 (NOAA) ; GMTED2010 et SRTM, courtoisie de l'U.S. Geological Survey ; EU-DEM, produit avec le financement de l'Union européenne, données Copernicus ; Autriche © offene Daten Österreichs, Digitales Geländemodell (DGM) Österreich ; Norvège © Kartverket ; Royaume-Uni © Environment Agency copyright and/or database right 2015, tous droits réservés.
 
+Première page : image composée pour ce jeu avec ses propres monuments, ses véhicules cités plus haut et les contours de Natural Earth, domaine public.
 Cartes postales : images calculées par le jeu lui-même.
 Vie privée : aucune publicité, aucun compte, aucun suivi. La partie reste sur l'appareil.

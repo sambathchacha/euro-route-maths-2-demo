@@ -12,6 +12,15 @@
   </head>
   <body>
     <div id="stage"></div>
+    <!-- Première page : une image toute prête, sans carte graphique ni calcul. Voir tools/une -->
+    <div id="une" aria-hidden="true">
+      <picture>
+        <source media="(max-aspect-ratio: 9/10)" srcset="./une/plateau-haut.webp" />
+        <img class="plateau" src="./une/plateau.webp" alt="" draggable="false" />
+      </picture>
+      <img class="nuage" src="./une/nuage.webp" alt="" draggable="false" />
+      <img class="nuage loin" src="./une/nuage.webp" alt="" draggable="false" />
+    </div>
     <div id="shade"></div>
     <div id="voile"></div>
     <main id="ui">
