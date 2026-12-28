@@ -1,1 +1,1 @@
-{"id":"BER","layout":"ZRH","fork":["bogen","linden"],"names":["Bogenstraße","Lindenallee"],"streets":["Werkstattstraße","Große Allee","Ziegelufer"],"lengths":[280,380,260],"library":1,"ports":{"PRG":"spreewald","AMS":"havel","CPH":"oder"},"biome":"plaine"}
+{"id":"BER","layout":"ZRH","fork":["bogen","linden"],"names":["Bogenstraße","Lindenallee"],"streets":["Werkstattstraße","Große Allee","Ziegelufer"],"lengths":[280,380,260],"library":1,"ports":{"PRG":"spreewald","AMS":"havel","CPH":"oder","WAW":"oderland"},"biome":"plaine"}
