@@ -1,11 +1,17 @@
 EURO-ROUTE MATHS 2 · CRÉDITS ET LICENCES
 
 Jeu, textes, routes, villes, sons et dessins : créations originales d'Euro-Route Maths.
-Six véhicules sont dessinés pour le jeu. Douze autres viennent de modèles 3D libres, cités plus bas.
+Dix-huit véhicules du garage viennent de modèles 3D libres, cités plus bas. L'autobus, l'autocar et les trams sont dessinés pour le jeu.
 Les noms des véhicules sont inventés. Les marques, les logos et les plaques d'origine ont été retirés.
 Ce jeu n'est affilié à aucun éditeur, à aucune marque et à aucun jeu de société.
 
-Véhicules d'après des modèles 3D publiés sur Sketchfab, licence Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Véhicules d'après des modèles 3D publiés sur Sketchfab et par Khronos, licence Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- Citadine : « Kiri '10 - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
+- Berline : « Trinity '03 - Low Poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/32ac065960334899afc8ff6fbb2d79ee ; et « Urban '10 - Low poly model », même auteur, https://sketchfab.com/3d-models/2866efdfa943484391ef8313768e074d
+- Aster GT : « Car Concept », Eric Chadwick, Darmstadt Graphics Group GmbH, 2024 (https://github.com/KhronosGroup/glTF-Sample-Assets), https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+- SUV : « Urban '10 - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/2866efdfa943484391ef8313768e074d ; et « Trinity '03 - Low Poly model », même auteur, https://sketchfab.com/3d-models/32ac065960334899afc8ff6fbb2d79ee
+- Camping-car : « European Delivery Van », evan.hiltz (https://sketchfab.com/evan.hiltz), https://sketchfab.com/3d-models/0b2f1ad95a79419f9a092420024d329c
+- Camion : « LCT 3000 '07- Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/3be03b6a43aa41898c9ca806b8787052
 - Puce : « Compact '07 - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/25c6874d173a4f6ca63e150bbd505686
 - Rétro 67 : « Lasley '67 - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/1269720ec7b84c899eac77c1d325141e
 - Hybride : « Kiri '10 - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
@@ -18,7 +24,8 @@ Véhicules d'après des modèles 3D publiés sur Sketchfab, licence Creative Com
 - Livreur : « European Delivery Van », evan.hiltz (https://sketchfab.com/evan.hiltz), https://sketchfab.com/3d-models/0b2f1ad95a79419f9a092420024d329c
 - Nomade : « Shvan 92 Traveller - Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/c5134fcf8d2944b4b8800ec46fa02e17
 - Porteur : « LCT 3000 '07- Low poly model », Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky), https://sketchfab.com/3d-models/3be03b6a43aa41898c9ca806b8787052
-Modifications : maillages allégés en trois niveaux de détail, textures réunies et réduites, badges, logos et plaques retirés, peinture au choix, postes de conduite ajoutés.
+- Autobus et autocar, pour leurs roues seulement : même modèle que le Porteur.
+Modifications : maillages allégés en trois niveaux de détail, textures réunies et réduites, badges, logos et plaques retirés, peinture au choix, postes de conduite ajoutés. Citadine, berline, Aster GT, SUV, camping-car et camion : proportions changées, morceaux assemblés, cellule du camping-car dessinée pour le jeu.
 
 Moteur 3D
 - Three.js 0.180.0, auteurs de three.js, licence MIT. Voir THREE-LICENSE.txt.
