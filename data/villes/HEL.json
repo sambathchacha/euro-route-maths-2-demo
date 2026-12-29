@@ -1,0 +1,1 @@
+{"id":"HEL","layout":"MIL","fork":["ranta","koivu"],"names":["Rantakatu","Koivukatu"],"streets":["Luistinkatu","Tuomiokirkonkatu","Torikatu"],"lengths":[240,320,250],"library":1,"ports":{"TLL":"satama","STO":"turku"},"biome":"scandinave"}

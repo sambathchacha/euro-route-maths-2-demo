@@ -1,1 +1,1 @@
-{"id":"NAP","layout":"ZRH","fork":["golfo","botteghe"],"names":["Via del Golfo","Via delle Botteghe"],"streets":["Via dei Forni","Corso del Teatro","Via dei Limoni"],"lengths":[250,330,240],"library":1,"ports":{"ROM":"campania"},"biome":"mediterranee"}
+{"id":"NAP","layout":"ZRH","fork":["golfo","botteghe"],"names":["Via del Golfo","Via delle Botteghe"],"streets":["Via dei Forni","Corso del Teatro","Via dei Limoni"],"lengths":[250,330,240],"library":1,"ports":{"ROM":"campania","VAL":"sorrento"},"biome":"mediterranee"}

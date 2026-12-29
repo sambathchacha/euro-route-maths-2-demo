@@ -1,0 +1,1 @@
+{"id":"SOF","layout":"MIL","fork":["rozova","gradinska"],"names":["Ulitsa Rozova","Ulitsa Gradinska"],"streets":["Ulitsa Lavandula","Bulevard Vitosha","Ulitsa Pazarna"],"lengths":[250,330,250],"library":1,"ports":{"BEG":"dragoman","BUC":"iskar","ATH":"struma"},"biome":"collines"}
