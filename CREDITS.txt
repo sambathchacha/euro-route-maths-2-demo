@@ -32,6 +32,7 @@ Moteur 3D
 
 Polices
 - Sofia Sans et Sofia Sans Extra Condensed, Lettersoup, licence SIL Open Font 1.1. Voir fonts/OFL.txt.
+- Lettres du logo, présentes seulement sous forme d'image : Titan One et Fredoka, licence SIL Open Font 1.1.
 
 Textures de la route, des murs et des feuillages : domaine public (CC0 1.0)
 - Poly Haven, https://polyhaven.com : clean_asphalt, asphalt_02, white_stucco, marble_01, white_sandstone_blocks_02, clay_roof_tiles_02, grey_roof_tiles_02, cobblestone_square, leafy_grass, forest_leaves_02, marble_cliff_01, gray_rocks, snow_02, farm_soil, fir_sapling_medium.
@@ -43,6 +44,8 @@ Plantes, arbustes et rochers scannés du bord de route : domaine public (CC0 1.0
 Carte d'Europe : image composée pour ce jeu à partir de données libres
 - Côtes, frontières, fleuves et lacs : Natural Earth, domaine public.
 - Relief : tuiles Terrain Tiles de Mapzen (Tilezen). Sources : ETOPO1 (NOAA) ; GMTED2010 et SRTM, courtoisie de l'U.S. Geological Survey ; EU-DEM, produit avec le financement de l'Union européenne, données Copernicus ; Autriche © offene Daten Österreichs, Digitales Geländemodell (DGM) Österreich ; Norvège © Kartverket ; Royaume-Uni © Environment Agency copyright and/or database right 2015, tous droits réservés.
+
+Musique : trois morceaux écrits pour ce jeu, joués avec les instruments de la banque FluidR3 GM de Frank Wen, licence MIT.
 
 Première page : image composée pour ce jeu avec ses propres monuments, ses véhicules cités plus haut et les contours de Natural Earth, domaine public.
 Cartes postales : images calculées par le jeu lui-même.

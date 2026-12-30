@@ -1,1 +1,1 @@
-{"id":"VAL","layout":"MIL","fork":["marsa","zebbug"],"names":["Triq il-Marsa","Triq iż-Żebbuġ"],"streets":["Triq il-Luzzu","Triq il-Baħar","Triq is-Suq"],"lengths":[230,310,240],"library":1,"ports":{"NAP":"port"},"biome":"mediterranee"}
+{"id":"VAL","layout":"MIL","fork":["marsa","zebbug"],"names":["Triq il-Marsa","Triq iż-Żebbuġ"],"streets":["Triq il-Luzzu","Triq il-Baħar","Triq is-Suq"],"lengths":[230,310,240],"library":1,"ports":{"NAP":"port"},"biome":"mediterranee","approach":{"rise":-6,"outer":540,"inner":322}}

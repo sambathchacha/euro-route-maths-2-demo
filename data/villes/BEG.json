@@ -1,1 +1,1 @@
-{"id":"BEG","layout":"ZRH","fork":["dunavska","parkovska"],"names":["Dunavska ulica","Parkovska ulica"],"streets":["Košarkaška ulica","Bulevar Lipa","Savska ulica"],"lengths":[260,340,250],"library":1,"ports":{"ZAG":"srem","BUD":"banat","SOF":"morava"},"biome":"plaine"}
+{"id":"BEG","layout":"ZRH","fork":["dunavska","parkovska"],"names":["Parkovska ulica","Dunavska ulica"],"streets":["Košarkaška ulica","Bulevar Lipa","Savska ulica"],"lengths":[260,340,250],"library":1,"ports":{"ZAG":"srem","BUD":"banat","SOF":"morava"},"biome":"plaine"}
