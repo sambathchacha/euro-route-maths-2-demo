@@ -5,7 +5,7 @@
 //    attend que personne n'y joue, prend la main et remplace la page aussitôt. Pas plus tôt : une ancienne page ne sait
 //    parler qu'à l'ancien service worker, et ne pourrait plus lancer un trajet.
 // 4. Une page ouverte garde ses propres fichiers jusqu'au bout.
-const version = "c782738dd66cad32283b";
+const version = "bddcc0800296c3b9f092";
 const scope = self.registration.scope,
   prefix = "erm2-alps-" + scope + "-",
   name = prefix + version;
